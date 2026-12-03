@@ -1,5 +1,8 @@
 # AdaptivePID: Dynamic Concurrency Regulator
 
+**Live Interactive Web App:** [https://subratsahu3.github.io/adaptive-pid/](https://subratsahu3.github.io/adaptive-pid/)
+
+
 A production-grade, closed-loop PID admission controller based on Little's Law ($L = \lambda W$) to prevent cascading brownouts in distributed microservices.
 
 ## Features
