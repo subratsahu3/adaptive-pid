@@ -1,5 +1,7 @@
 # AdaptivePID: Dynamic Concurrency Regulator
 
+[![CI](https://github.com/subratsahu3/adaptive-pid/actions/workflows/ci.yml/badge.svg)](https://github.com/subratsahu3/adaptive-pid/actions/workflows/ci.yml)
+
 **Live Interactive Web App:** [https://subratsahu3.github.io/adaptive-pid/](https://subratsahu3.github.io/adaptive-pid/)
 
 
